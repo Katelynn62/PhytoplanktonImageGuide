@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta charset="utf-8"/>
+<link href="style.css" rel="stylesheet"/>
+<script src="isotope-docs/js/jquery.min.js"></script>
+<script src="isotope-docs/isotope.pkgd.min.js"></script>
+<title>Vermont Limnology Phytoplankton ID Guide</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/></head>
+<body>
+<header><p class="eyebrow">VERMONT LIMNOLOGY LABORATORY</p><h1>Phytoplankton Identification Guide</h1><p class="header-subtitle">Explore freshwater phytoplankton through microscopy, taxonomy, and ecology.</p></header>
+<div class="instructions">
+<h3>Explore the collection</h3>
+<p>Search for a genus or species, or combine taxonomic and morphology filters. Hover to identify a specimen; select an image to view its profile.</p>
+</div>
+<p><input aria-label="Search by genus or species" class="quicksearch" placeholder="Search by genus or species…" type="text"/></p>
+<div class="filters">
+<div class="ui-group">
+<h3>Taxa</h3>
+<div class="button-group js-radio-button-group" data-filter-group="taxa">
+<button class="button is-checked" data-filter="">Any</button>
+<button class="button" data-filter=".chrysophyte">Chrysophyte</button>
+<button class="button" data-filter=".cryptomonad">Cryptomonad</button>
+<button class="button" data-filter=".cyano">Cyanobacteria</button>
+<button class="button" data-filter=".diatom">Diatom</button>
+<button class="button" data-filter=".dinoflagellate">Dinoflagellate</button>
+<button class="button" data-filter=".euglenoid">Euglenoid</button>
+<button class="button" data-filter=".green">Green</button>
+<button class="button" data-filter=".haptophyte">Haptophyte</button>
+<button class="button" data-filter=".synurophyte">Synurophyte</button>
+</div>
+</div>
+<div class="ui-group">
+<h3>Morphology</h3>
+<div class="button-group js-radio-button-group" data-filter-group="morphology">
+<button class="button is-checked" data-filter="">Any</button>
+<button class="button" data-filter=".unicell">Unicell</button>
+<button class="button" data-filter=".colonial">Colonial</button>
+<button class="button" data-filter=".filamentous">Filamentous</button>
+<button class="button" data-filter=".chain">Chain</button>
+</div>
+</div>
+</div>
+<p class="gallery-label">MICROSCOPY GALLERY</p><div aria-live="polite" class="grid" id="gallery"></div>
+<div class="footer">
+<p>This database was created by Lindsay VanFossen, Audrey Manning and Katelynn Warner, members of the Vermont Limnology Lab at the University of Vermont.</p>
+</div>
+<script defer="" src="gallery.js"></script></body>
+</html>
