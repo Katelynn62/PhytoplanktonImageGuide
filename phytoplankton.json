@@ -1,4 +1,4 @@
-{
+﻿{
   "guide": "Vermont Limnology Phytoplankton ID Guide",
   "description": "Organism and image data extracted from the supplied HTML gallery and available organism detail pages.",
   "filter_groups": {
@@ -50,7 +50,7 @@
           "Ralfs 1848"
         ],
         "functional_groups": [
-          "N or Na: \"Continuous or semi-continuos mixed layer of 2-3m in thickness. This assoociation can be represented in shallow lakes where the mean depth is of this order or greater, as well as in the epilimnia of stratified lakes when the mixing criterion is stratified.\" (Padisa ́k et al. 2009)"
+          "N or Na: \"Continuous or semi-continuos mixed layer of 2-3m in thickness. This assoociation can be represented in shallow lakes where the mean depth is of this order or greater, as well as in the epilimnia of stratified lakes when the mixing criterion is stratified.\" (Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "Which lakes has this taxa been found in?",
         "images": [
@@ -83,8 +83,8 @@
         "description": "Mougeotia is a genus of green algae in the family Mougeotiaceae. They are typically found in freshwater environments and are characterized by their distinctive shape and arrangement of cells.",
         "taxonomy": {
           "phylum": "Chlorophyta",
-          "class": "",
-          "order": "",
+          "class": "Zygnematophyceae",
+          "order": "Zygnematales",
           "family": "Mougeotiaceae",
           "genus": "Mougeotia"
         },
@@ -92,7 +92,7 @@
           "C. Agardh 1824"
         ],
         "functional_groups": [
-          "T: \"Persistently mixed layers, in which light is increasingly the limiting constraint and thus optically deep, mixed environments including clear epilimnia of deep lakes in summer.\" (Padisa ́k et al. 2009)"
+          "T: \"Persistently mixed layers, in which light is increasingly the limiting constraint and thus optically deep, mixed environments including clear epilimnia of deep lakes in summer.\" (Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "Lake Champlain, ____.",
         "images": [
@@ -131,7 +131,7 @@
         },
         "description": "Ulothrix is a genus of filamentous green algae in the family Ulothricaceae. Characterized by their attached, unbranched trichomes, cylindrical to barrel-shaped cells containing one parietal chloroplast and one or more pyrenoids. Cell walls either thin or thick with H-shaped pieces. Probably cosmopolitan, widely distributed in flowing and still water.",
         "references": [
-          "Kützing 1848"
+          "Kutzing 1848"
         ],
         "functional_groups": [
           "MP: \"Frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"
@@ -379,7 +379,7 @@
         }
       ],
       "details": {
-        "description": "Melosira is a genus of diatoms, in the family Bacillariaceae. Cells are cylindrical, forming chains. Frustules are 6-30 µm in diameter with a mantle height of 5-15 µm. The valve face is slightly convex, covered with small spines. The mantle is covered by small granules. Common in freshwater environments.",
+        "description": "Melosira is a genus of diatoms, in the family Bacillariaceae. Cells are cylindrical, forming chains. Frustules are 6-30 Âµm in diameter with a mantle height of 5-15 Âµm. The valve face is slightly convex, covered with small spines. The mantle is covered by small granules. Common in freshwater environments.",
         "taxonomy": {
           "phylum": "Bacillariophyta",
           "class": "Bacillariophyceae",
@@ -555,7 +555,27 @@
           "gallery_caption": "Oscilliatoria sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Cyanobacteria",
+          "class": "Cyanophyceae",
+          "order": "Oscillatoriales",
+          "family": "Oscillatoriaceae",
+          "genus": "Oscillatoria"
+        },
+        "description": "A genus of cyanobacteria, known for their motile nature, earning them the name 'oscillatoria'. They are filamentous, with trichomes that are unbranched. There is no constictions at the cross walls, and the apical cells are rounded or slightly tapered.",
+        "references": ["Vaucher ex Gomont, 1892"],
+        "functional_groups": ["MP: \"frequently stirred up, inorganically turbid shallow lakes.\", TC : \"eutrophic standing waters, or slow flowing rivers with emergent macrophytes.\"(Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "oscilliatoria-sp-detail-1",
+            "src": "images/oscilliatoria.png",
+            "alt": "Oscilliatoria sp.",
+            "caption": "Photo: 2014 Algae Class, Morales"
+          }
+        ]
+      }
     },
     {
       "id": "planktolyngbya-sp",
@@ -810,8 +830,8 @@
       }
     },
     {
-      "id": "chlorognium-sp",
-      "scientific_name": "Chlorognium sp.",
+      "id": "chlorogonium-sp",
+      "scientific_name": "Chlorogonium sp.",
       "taxa": [
         "green"
       ],
@@ -822,10 +842,30 @@
         {
           "src": "images/chlorogonium.png",
           "alt": "No Image",
-          "gallery_caption": "Chlorognium sp."
+          "gallery_caption": "Chlorogonium sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Volvocales",
+          "family": "Haematococcaceae",
+          "genus": "Chlorogonium"
+        },
+        "description": "A genus of unicellular green algae, in the family Haematococcaceae. Cells are solitary and motile. Characterized by their cup-shaped chloroplasts, single pyrenoid and two equal flagella.",
+        "references": ["Ehrenberg, 1836"],
+        "functional_groups": ["X2: \"Habitat template: shallow, meso-eutrophic environments (Padisak et al. 2009)\""],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "chlorogonium-sp-detail-1",
+            "src": "images/chlorogonium.png",
+            "alt": "Chlorogonium sp.",
+            "caption": ""
+          }
+        ]
+      }
     },
     {
       "id": "closteriopsis-sp",
@@ -1752,24 +1792,6 @@
       }
     },
     {
-      "id": "entomoneis-sp",
-      "scientific_name": "Entomoneis sp.",
-      "taxa": [
-        "diatom"
-      ],
-      "morphology": [
-        "unicell"
-      ],
-      "images": [
-        {
-          "src": "images/entomoneis.png",
-          "alt": "No Image",
-          "gallery_caption": "Entomoneis sp."
-        }
-      ],
-      "details": null
-    },
-    {
       "id": "epithemia-sp",
       "scientific_name": "Epithemia sp.",
       "taxa": [
@@ -1795,7 +1817,7 @@
         },
         "description": "Epithemia is a genus of diatom with raphes arched towards the dorsal margin creating their distinct hat shaped form. The raphe opens internally into a canal.",
         "references": [
-          "Kütz. 1844"
+          "KÃ¼tz. 1844"
         ],
         "functional_groups": [
           "MP: \" frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"
@@ -1827,7 +1849,27 @@
           "gallery_caption": "Frustulia sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Bacillariophyceae",
+          "order": "Naviculales",
+          "family": "Amphipleuraceae",
+          "genus": "Frustulia"
+        },
+        "description": "Frustulia is a genus of diatom characterized by a valve with distinct median longitudinal ribs, froming a single tip at valve ends. Frustulia have raphes present between longitudinal ribs. The striae are fine, forming transapical and longitudinal rows.",
+        "references": ["Rabenhorst 1853"],
+        "functional_groups": ["MP: \" frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "frustulia-sp-detail-1",
+            "src": "images/frustulia.png",
+            "alt": "Frustulia sp.",
+            "caption": "Photo: Manoylov"
+          }
+        ]
+      }
     },
     {
       "id": "gomphonema-sp",
@@ -1845,7 +1887,27 @@
           "gallery_caption": "Gomphonema sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Bacillariophyceae",
+          "order": "Cymbellales",
+          "family": "Gomphonemataceae",
+          "genus": "Gomphonema"
+        },
+        "description": "A genus of asymmetric biraphid diatom, with a raphe positioned along the ventral margin. Characterised by distinct wedge shape.",
+        "references": ["Ehrenberg (1832)"],
+        "functional_groups": ["MP: \" frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "gomphonema-sp-detail-1",
+            "src": "images/gomphonema.png",
+            "alt": "Gomphonema sp.",
+            "caption": "Photo: 2014 Algae Class, Morales"
+          }
+        ]
+      }
     },
     {
       "id": "gyrosigma-sp",
@@ -1863,11 +1925,31 @@
           "gallery_caption": "Gyrosigma sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Bacillariophyceae",
+          "order": "Naviculales",
+          "family": "Pleurosigmataceae",
+          "genus": "Gyrosigma"
+        },
+        "description": "A genus of symmetric biraphid diatom, with a raphe positioned along the ventral margin. Characterised by distinct sigmoid or s like shape.",
+        "references": ["Hassall 1845"],
+        "functional_groups": ["MP: \" frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "gyrosigma-sp-detail-1",
+            "src": "images/gyrosigma.png",
+            "alt": "Gyrosigma sp.",
+            "caption": "Photo: Morales"
+          }
+        ]
+      }
     },
     {
-      "id": "hantzchia-amphyoxis",
-      "scientific_name": "Hantzchia amphyoxis",
+      "id": "Hantzschia-sp.",
+      "scientific_name": "Hantzschia sp.",
       "taxa": [
         "diatom"
       ],
@@ -1878,10 +1960,30 @@
         {
           "src": "images/hantzchia.png",
           "alt": "No Image",
-          "gallery_caption": "Hantzchia amphyoxis"
+          "gallery_caption": "Hantzschia sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Bacillariophyceae",
+          "order": "Bacillariales",
+          "family": "Bacillariaceae",
+          "genus": "Hantzchia"
+        },
+        "description": "A genus of asymmetric biraphid diatom, with a raphe contained within a canal and eccentrically positioned on the valve margin.",
+        "references": ["Grunow 1877"],
+        "functional_groups": ["MP: \" frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "hantzchia-sp-detail-1",
+            "src": "images/hantzchia.png",
+            "alt": "Hantzschia sp.",
+            "caption": "Photo: Manoylov"
+          }
+        ]
+      }
     },
     {
       "id": "pinnularia-sp",
@@ -1899,7 +2001,27 @@
           "gallery_caption": "Pinnularia sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Bacillariophyceae",
+          "order": "Naviculales",
+          "family": "Pinnulariaceae",
+          "genus": "Pinnularia"
+        },
+        "description": "A genus of symmetric biraphid diatom, characterized by rounded ends and a raphe positioned along the ventral margin.",
+        "references": ["Ehrenberg (1843)"],
+        "functional_groups": ["MP : \" frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "pinnularia-sp-detail-1",
+            "src": "images/pinnularia.png",
+            "alt": "Pinnularia sp.",
+            "caption": "Photo:  Proyecto Agua, iNaturalist"
+          }
+        ]
+      }
     },
     {
       "id": "navicula-sp",
@@ -1917,7 +2039,27 @@
           "gallery_caption": "Navicula sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Bacillariophyceae",
+          "order": "Naviculales",
+          "family": "Naviculaceae",
+          "genus": "Navicula"
+        },
+        "description": "A genus of symmetric biraphid diatom, characterized by boat like shape and a raphe positioned along the ventral margin.",
+        "references": ["Bory de Saint-Vincent 1822"],
+        "functional_groups": ["MP: \"Frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "navicula-sp-detail-1",
+            "src": "images/navicula.png",
+            "alt": "Navicula sp.",
+            "caption": "Photo: Marina Potapova, western diatoms"
+          }
+        ]
+      }
     },
     {
       "id": "rhopalodia-sp",
@@ -1935,7 +2077,27 @@
           "gallery_caption": "Rhopalodia sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Bacillariophyceae",
+          "order": "Rhopalodiales",
+          "family": "Rhopalodiaceae",
+          "genus": "Rhopalodia"
+        },
+        "description": "A genus of Epithemioid diatom, characterized by a shape that resembles half of an orange. ",
+        "references": ["O. Muller 1895"],
+        "functional_groups": ["MP: \"frequently stirred up, inorganically turbid shallow lakes.\"(Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "rhopalodia-sp-detail-1",
+            "src": "images/rhopalodia.png",
+            "alt": "Rhopalodia sp.",
+            "caption": "Photo: 2013 Algae Class, Morales"
+          }
+        ]
+      }
     },
     {
       "id": "stauroneis-sp",
@@ -1953,7 +2115,27 @@
           "gallery_caption": "Stauroneis sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Bacillariophyceae",
+          "order": "Naviculales",
+          "family": "Stauroneidaceae",
+          "genus": "Stauroneis"
+        },
+        "description": "A diverse genus of symmetric biraphid diatoms, characterized by naviculoid and mostly solitary cells with two chloroplasts.",
+        "references": ["Ehrenberg 1842"],
+        "functional_groups": ["MP : \" frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "stauroneis-sp-detail-1",
+            "src": "images/stauroneis.png",
+            "alt": "Stauroneis sp.",
+            "caption": "Photo: Manoylov"
+          }
+        ]
+      }
     },
     {
       "id": "stephanodiscus-sp",
@@ -1971,7 +2153,27 @@
           "gallery_caption": "Stephanodiscus sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Coscinodiscophyceae",
+          "order": "Thalassiosirales",
+          "family": "Stephanodiscaceae",
+          "genus": "Stephanodiscus"
+        },
+        "description": "A widespread genus of centric diatoms, characterized by a marginal spines and radial striae.",
+        "references": ["Ehrenberg 1845"],
+        "functional_groups": ["B: \" mesotrophic small- and mediumsized lakes with species sensitive to the onset of stratification.\", C: \" eutrophic small- and medium sized lakes with species sensitive to the onset of stratification.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "stephanodiscus-sp-detail-1",
+            "src": "images/stephanodiscus.png",
+            "alt": "Stephanodiscus sp.",
+            "caption": "Photo: Morales"
+          }
+        ]
+      }
     },
     {
       "id": "surirella-sp",
@@ -1989,7 +2191,27 @@
           "gallery_caption": "Surirella sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Bacillariophyceae",
+          "order": "Surirellales",
+          "family": "Surirellaceae",
+          "genus": "Surirella"
+        },
+        "description": "A genus of benthic Surirelloid diatoms, characterized by a canal raphe running around the entire valve margin,often raised on a keel.",
+        "references": ["Turpin 1828"],
+        "functional_groups": ["MP: \" frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "surirella-sp-detail-1",
+            "src": "images/surirella.png",
+            "alt": "Surirella sp.",
+            "caption": "Photos: Manoylov"
+          }
+        ]
+      }
     },
     {
       "id": "ulnaria-sp",
@@ -2007,7 +2229,27 @@
           "gallery_caption": "Ulnaria sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Fragilariophyceae",
+          "order": "Fragilariales",
+          "family": "Fragilariaceae",
+          "genus": "Ulnaria"
+        },
+        "description": "A genus of araphid diatom, characterized by narrow elongated shape, with some species reaching lengths of up to 500 microns",
+        "references": ["(Kütz.) Compère 2001"],
+        "functional_groups": ["MP : \" frequently stirred up, inorganically turbid shallow lakes.\", D: \"shallow turbid waters including rivers.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "ulnaria-sp-detail-1",
+            "src": "images/ulnaria.png",
+            "alt": "Ulnaria sp.",
+            "caption": "Photos: 2013 Algae Class, Morales"
+          }
+        ]
+      }
     },
     {
       "id": "peridinium-sp",
@@ -2025,7 +2267,27 @@
           "gallery_caption": "Peridinium sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Dinoflagellata",
+          "class": "Dinophyceae",
+          "order": "Peridiniales",
+          "family": "Peridiniaceae",
+          "genus": "Peridinium"
+        },
+        "description": "A genus of dinoflagellates characterized by thick, faceted cellulose thecal plates, a prominent transverse girdle (cingulum) and longitudinal sulcus housing two flagella, and the absence of the long, prominent horns found in Ceratium.",
+        "references": ["Ehrenberg, 1830"],
+        "functional_groups": ["Lo: \" deep and shallow, oligo to eutrophic, medium to large lakes.\", B: \" mesotrophic small- and medium sized lakes with species sensitive to the onset of stratification.\", LM: \"eutrophic to hypertrophic, small- to medium-sized lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "Photo: Morales",
+        "images": [
+          {
+            "image_id": "peridinium-sp-detail-1",
+            "src": "images/peridinium.png",
+            "alt": "Peridinium sp.",
+            "caption": ""
+          }
+        ]
+      }
     },
     {
       "id": "actinastrum-sp",
@@ -2043,29 +2305,31 @@
           "gallery_caption": "Actinastrum sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Trebouxiophyceae",
+          "order": "Chlorellales",
+          "family": "Chlorellaceae",
+          "genus": "Actinastrum"
+        },
+        "description": "A genus of colonial green algae known for forming star shaped colonies. Cells vary in shape across species but are typically elongated, cylyndrical, cigar shaped or pointed cells.",
+        "references": ["Lagerheim, 1882"],
+        "functional_groups": ["J:\" shallow, mixed, highly enriched systems (including many low-gradient rivers).\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "actinastrum-sp-detail-1",
+            "src": "images/actinastrum.png",
+            "alt": "Actinastrum sp.",
+            "caption": "Photo: 2013 Algae Class, Lee"
+          }
+        ]
+      }
     },
     {
-      "id": "actinastrum-hantzschii",
-      "scientific_name": "Actinastrum hantzschii",
-      "taxa": [
-        "green"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/Actinastrum_hantzschii_DairyFarmPond_C1.jpg",
-          "alt": "No Image",
-          "gallery_caption": "Actinastrum hantzschii"
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "botryococcus-braunii",
-      "scientific_name": "Botryococcus braunii",
+      "id": "botryococcus-sp",
+      "scientific_name": "Botryococcus sp.",
       "taxa": [
         "green"
       ],
@@ -2079,7 +2343,27 @@
           "gallery_caption": "Botryococcus braunii"
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Trebouxiophyceae",
+          "order": "Trebouxiales",
+          "family": "Botryococcaceae",
+          "genus": "Botryococcus"
+        },
+        "description": "Botryococcus is a genus of green algae characterized by ovoid to pyriform cells embedded in a tough, hydrocarbon-rich mucilaginous matrix that forms irregular, grape-like clusters. Known for its abiliy to secrete hydrocarbons and lipids.",
+        "references": ["Kützing, 1849"],
+        "functional_groups": [],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "botryococcus-braunii-detail-1",
+            "src": "images/botryococcus_braunii.png",
+            "alt": "Botryococcus braunii",
+            "caption": "Photo: 2013 Algae ClassVaelli"
+          }
+        ]
+      }
     },
     {
       "id": "coelastrum-sp",
@@ -2097,25 +2381,27 @@
           "gallery_caption": "Coelastrum sp."
         }
       ],
-      "details": null
-    },
-    {
-      "id": "coelastrum-sp-1000x-magnification",
-      "scientific_name": "Coelastrum sp. 1000x magnification",
-      "taxa": [
-        "green"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/coelastrum2.png",
-          "alt": "No Image",
-          "gallery_caption": "Coelastrum sp. 1000x magnification"
-        }
-      ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Sphaeropleales",
+          "family": "Scenedesmaceae",
+          "genus": "Coelastrum"
+        },
+        "description": "Coelastrum is a genus of non-motile freshwater green algae that forms distinctive hollow, spherical colonies (coenobia) composed of 4 to 64 interconnected spherical or polygonal cells.",
+        "references": ["Nägeli, 1849"],
+        "functional_groups": ["J: \" Shallow, mixed, highly enriched systems (including many low-gradient rivers).\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "coelastrum-sp-detail-1",
+            "src": "images/coelastrum.png",
+            "alt": "Coelastrum sp.",
+            "caption": "Photo: 2014 Algae Class, Morales"
+          }
+        ]
+      }
     },
     {
       "id": "crucigenia-sp",
@@ -2133,25 +2419,27 @@
           "gallery_caption": "Crucigenia sp."
         }
       ],
-      "details": null
-    },
-    {
-      "id": "crucigenia-tetrapedia",
-      "scientific_name": "Crucigenia tetrapedia",
-      "taxa": [
-        "green"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/crucigenia2.png",
-          "alt": "No Image",
-          "gallery_caption": "Crucigenia tetrapedia"
-        }
-      ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Sphaeropleales",
+          "family": "Scenedesmaceae",
+          "genus": "Crucigenia"
+        },
+        "description": "Crucigenia is a genus of freshwater green algae, typically forming flat, four-celled square colonies (coenobia) around a small central opening. Cells vary in shape across species, from triangular or ovoid to ellipsoid or rectangular. Each cell has one nucleus and a single chloroplast.",
+        "references": ["Morren, 1830"],
+        "functional_groups": ["J: \" Shallow, mixed, highly enriched systems (including many low-gradient rivers).\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "crucigenia-sp-detail-1",
+            "src": "images/crucigenia.png",
+            "alt": "Crucigenia sp.",
+            "caption": "Photos: 2013 Algae Class, Glenn, Manoylov"
+          }
+        ]
+      }
     },
     {
       "id": "dictyosphaerium-sp",
@@ -2169,7 +2457,27 @@
           "gallery_caption": "Dictyosphaerium sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Trebouxiophyceae",
+          "order": "Chlorellales",
+          "family": "Chlorellaceae",
+          "genus": "Dictyosphaerium"
+        },
+        "description": "A genus of green algae that forms free-floating, spherical to irregular colonies (typically 4 to 64 cells) embedded in a clear mucilaginous envelope, where cells sit at the ends of thin, dichotomously branching threads radiating from the colony's center. Individual cells are small, smooth-walled, and spherical, oval, or ovoid in shape, each containing a single parietal cup-shaped chloroplast with one pyrenoid.",
+        "references": ["Nägeli, 1849"],
+        "functional_groups": ["F: \" clear, deeply mixed meso-eutrophic lakes.\", K: \"shallow, nutrient-rich water columns.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "dictyosphaerium-sp-detail-1",
+            "src": "images/dictyosphaerium.png",
+            "alt": "Dictyosphaerium sp.",
+            "caption": "Photo: Morales"
+          }
+        ]
+      }
     },
     {
       "id": "gloeocystis-sp",
@@ -2187,7 +2495,27 @@
           "gallery_caption": "Gloeocystis sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Sphaeropleales",
+          "family": "Radiococcaceae",
+          "genus": "Gleocystis"
+        },
+        "description": "A genus of green algae that forms spherical to irregular colonies of cells embedded in a typically layered mucilaginous matrix. Individual cells are spherical or ovoid, each containing a single parietal chloroplast with one pyrenoid",
+        "references": ["Nägeli, 1849"],
+        "functional_groups": ["F: \" clear, deeply mixed meso-eutrophic lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "gloeocystis-sp-detail-1",
+            "src": "images/gloeocystis.png",
+            "alt": "Gloeocystis sp.",
+            "caption": "Photo: 2013 Algae Class, Vander Meer"
+          }
+        ]
+      }
     },
     {
       "id": "kirchneriella-sp",
@@ -2205,11 +2533,31 @@
           "gallery_caption": "Kirchneriella sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Sphaeropleales",
+          "family": "Selenastraceae",
+          "genus": "Kirchneriella"
+        },
+        "description": "A genus of green algae, known for small colonies of curved, crescent- or sickle-shaped cells held together in a thin mucilaginous sheath.",
+        "references": ["Schmidle, 1893"],
+        "functional_groups": ["J: \" Shallow, mixed, highly enriched systems (including many low-gradient rivers).\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "kirchneriella-sp-detail-1",
+            "src": "images/kirchneriella.png",
+            "alt": "Kirchneriella sp.",
+            "caption": "Photo: Morales"
+          }
+        ]
+      }
     },
     {
-      "id": "micractinium-pusillum",
-      "scientific_name": "Micractinium pusillum",
+      "id": "micractinium-sp.",
+      "scientific_name": "Micractinium sp.",
       "taxa": [
         "green"
       ],
@@ -2220,15 +2568,35 @@
         {
           "src": "images/micractinium.png",
           "alt": "No Image",
-          "gallery_caption": "Micractinium pusillum"
+          "gallery_caption": "Micractinium sp."
         },
         {
           "src": "images/micractinium2.png",
           "alt": "No Image",
-          "gallery_caption": "Micractinium pusillum"
+          "gallery_caption": "Micractinium sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Trebouxiophyceae",
+          "order": "Chlorellales",
+          "family": "Chlorellaceae",
+          "genus": "Micractinium"
+        },
+        "description": "A genus of colonial green algae, characterized by spherical cells forming irregular shaped colonies.  Many species grow long, narrow bristles that taper from base to tip.",
+        "references": ["Fresenius, 1858"],
+        "functional_groups": ["F: \" clear, deeply mixed meso-eutrophic lakes.\", J: \"shallow, mixed, highly enriched systems (including many low-gradient rivers).\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "micractinium-pusillum-detail-1",
+            "src": "images/micractinium2.png",
+            "alt": "Micractinium sp.",
+            "caption": "Photos: 2013 Algae Class, Lee, Manoylov"
+          }
+        ]
+      }
     },
     {
       "id": "oocystis-sp",
@@ -2246,7 +2614,27 @@
           "gallery_caption": "Oocystis sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Trebouxiophyceae",
+          "order": "Chlorellales",
+          "family": "Oocystaceae",
+          "genus": "Oocystis"
+        },
+        "description": "A genus of colonial green algae, characterized by colonies of 2 to 4 to 8 fusiform, ellipsoid, oval to nearly spherical cells within a thin mucilage. Think cells in a bag ",
+        "references": ["Nägeli ex A.Braun, 1855"],
+        "functional_groups": ["F: \" clear, deeply mixed meso-eutrophic lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "oocystis-sp-detail-1",
+            "src": "images/oocystis.png",
+            "alt": "Oocystis sp.",
+            "caption": "Photo: Morales"
+          }
+        ]
+      }
     },
     {
       "id": "quadrigula-sp",
@@ -2264,7 +2652,27 @@
           "gallery_caption": "Quadrigula sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Sphaeropleales",
+          "family": "Selenastraceae",
+          "genus": "Quadrigula"
+        },
+        "description": "A genus of colonial green algae, characterized by colonies of two, four, or eight cells held together inside a shared mucilaginous sheath. Cells are cigar-shaped or needle-like, roughly 7 to 45 µm long and 1 to 8 µm wide, with rounded or pointed tips.",
+        "references": ["Printz, 1916"],
+        "functional_groups": ["F: \" clear, deeply mixed meso-eutrophic lakes.\", J: \"shallow, mixed, highly enriched systems (including many low-gradient rivers).\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "quadrigula-sp-detail-1",
+            "src": "images/quadrigula.png",
+            "alt": "Quadrigula sp.",
+            "caption": "Photo: 2013 Algae Class, Lee"
+          }
+        ]
+      }
     },
     {
       "id": "scenedesmus-sp",
@@ -2282,11 +2690,31 @@
           "gallery_caption": "Scenedesmus sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Sphaeropleales",
+          "family": "Scenedesmaceae",
+          "genus": "Scenedesmus"
+        },
+        "description": "A single celled or colonial genus of green algae; forming 2 to 32-celled, typically 4- or 8-celled coenobia; surrounding mucilaginous matrix present or absent. Cells arranged linearly, alternating or in 2-3 rows, touching with the lateral walls",
+        "references": ["Meyen, 1829"],
+        "functional_groups": ["J: \" Shallow, mixed, highly enriched systems (including many low-gradient rivers).\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "scenedesmus-sp-detail-1",
+            "src": "images/scenedesmus.png",
+            "alt": "Scenedesmus sp.",
+            "caption": "Photos: Morales"
+          }
+        ]
+      }
     },
     {
-      "id": "selenastrum-westii",
-      "scientific_name": "Selenastrum westii",
+      "id": "selenastrum-sp.",
+      "scientific_name": "Selenastrum sp.",
       "taxa": [
         "green"
       ],
@@ -2297,14 +2725,34 @@
         {
           "src": "images/selenastrum.png",
           "alt": "No Image",
-          "gallery_caption": "Selenastrum westii"
+          "gallery_caption": "Selenastrum sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Sphaeropleales",
+          "family": "Selenastraceae",
+          "genus": "Selenastrum"
+        },
+        "description": "A a genus of freshwater green algae with strongly curved, lunate, or crescent-shaped cells with pointed tips. Often forms colonies of 4, 8, 16, or 32 cells, typically attached along their convex sides, sometimes within a mucilaginous envelope.",
+        "references": ["Reinsch, 1866"],
+        "functional_groups": ["J: \" Shallow, mixed, highly enriched systems (including many low-gradient rivers).\", F: \"clear, deeply mixed meso-eutrophic lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "selenastrum-westii-detail-1",
+            "src": "images/selenastrum.png",
+            "alt": "Selenastrum sp.",
+            "caption": "Photo: 2013 Algae Class, Fetscher and Manoylov"
+          }
+        ]
+      }
     },
     {
-      "id": "sorastrum-spinulosum",
-      "scientific_name": "Sorastrum spinulosum",
+      "id": "sorastrum-sp.",
+      "scientific_name": "Sorastrum sp.",
       "taxa": [
         "green"
       ],
@@ -2315,10 +2763,30 @@
         {
           "src": "images/sorastrum_spinulosum.png",
           "alt": "No Image",
-          "gallery_caption": "Sorastrum spinulosum"
+          "gallery_caption": "Sorastrum sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Sphaeropleales",
+          "family": "Hydrodictyaceae",
+          "genus": "Sorastrum"
+        },
+        "description": "A genus of colonial green algae that forms spherical clusters made of roughly 4 to 128 cells held together in the center by gelatinous strands or a central mucilage body. Cells are often kidney, pear, wedge, or rhomboid shaped (or spherical in some species), usually carrying 1 to 4 outward-pointing spines.",
+        "references": ["Kützing, 1845"],
+        "functional_groups": ["J: \" Shallow, mixed, highly enriched systems (including many low-gradient rivers).\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "sorastrum-spinulosum-detail-1",
+            "src": "images/sorastrum_spinulosum.png",
+            "alt": "Sorastrum spinulosum",
+            "caption": "Photo: Manoylov"
+          }
+        ]
+      }
     },
     {
       "id": "sphaerocystis-sp",
@@ -2341,7 +2809,27 @@
           "gallery_caption": "Sphaerocystis sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Volvocales",
+          "family": "Sphaerocystidaceae",
+          "genus": "Sphaerocystis"
+        },
+        "description": "A genus of colonial green algae which forms spherical colonies with 4-32 (-64) cells embedded in extensive mucilage. Cells spherical, clustered in mucilage in groups of four or more or less dispersed.",
+        "references": ["R.Chodat, 1897"],
+        "functional_groups": ["F: \" clear, deeply mixed meso-eutrophic lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "sphaerocystis-sp-detail-1",
+            "src": "images/sphaerocystis2.png",
+            "alt": "Sphaerocystis sp.",
+            "caption": "Photos: Morales"
+          }
+        ]
+      }
     },
     {
       "id": "tetrastrum-sp",
@@ -2359,7 +2847,27 @@
           "gallery_caption": "Tetrastrum sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Sphaeropleales",
+          "family": "Scenedesmaceae",
+          "genus": "Tetrastrum"
+        },
+        "description": "A genus of colonial green algae which forms flat, four-celled colonies, often arranged cross-wise or in square/oval outlines. Tetrastum typically have delicate spines along the outer cell margins, though a few (such as Tetrastrum glabrum) lack spines and tend to have more oval cells.",
+        "references": ["Chodat, 1895"],
+        "functional_groups": ["J - \"shallow, mixed, highly enriched systems\" (Padisa Ìk et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "tetrastrum-sp-detail-1",
+            "src": "images/tetrastrum.png",
+            "alt": "Tetrastrum sp.",
+            "caption": "Photo: DeColibus"
+          }
+        ]
+      }
     },
     {
       "id": "tetraspora-sp",
@@ -2377,7 +2885,27 @@
           "gallery_caption": "Tetraspora sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Volvocales",
+          "family": "Tetrasporaceae",
+          "genus": "Tetraspora"
+        },
+        "description": "A genus of green algae, characterized by large colionies containing tens to thousands of cells embedded in a thick mucilage. Cells scattered or arranged in groups of 2 or 4 often with sheath boundaries remaining distinct within wall matrix. May be benthic or planktonic, with some species forming long filaments. ",
+        "references": ["Link ex Desvaux, 1818"],
+        "functional_groups": ["F: \" clear, deeply mixed meso-eutrophic lakes.\", TD: \" mesotrophic standing waters, or slow-flowing rivers with emergent macrophytes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "tetraspora-sp-detail-1",
+            "src": "images/tetraspora.png",
+            "alt": "Tetraspora sp.",
+            "caption": "Photo: 2013 Algae Class, Fetscher"
+          }
+        ]
+      }
     },
     {
       "id": "volvox-sp",
@@ -2395,29 +2923,30 @@
           "gallery_caption": "Volvox sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Chlorophyta",
+          "class": "Chlorophyceae",
+          "order": "Volvocales",
+          "family": "Volvocaceae",
+          "genus": "Volvox"
+        },
+        "description": "Genus of colonial green algae, characterized by forming large colonies. Colonies are spherical, subspherical, ellipsoidal or ovoid, containing 500-50,000 cells arranged at the periphery of a gelatinous matrix, forming a hollow sphere.",
+        "references": ["Linnaeus, 1758"],
+        "functional_groups": ["G - \"nutrient-rich conditions in stagnating water columns; small eutrophic lakes and very stable phases in larger river-fed basins and storage reservoirs.\"(Padisa Ìk et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "volvox-sp-detail-1",
+            "src": "images/volvox.png",
+            "alt": "Volvox sp.",
+            "caption": "Photo: 2013 Algae Class, Lee"
+          }
+        ]
+      }
     },
-    {
-      "id": "aphanocapsa-sp",
+     { "id": "aphanocapsa-sp.",
       "scientific_name": "Aphanocapsa sp.",
-      "taxa": [
-        "cyano"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/aphanocapsa.png",
-          "alt": "No Image",
-          "gallery_caption": "Aphanocapsa sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "aphanocapsa-holistica",
-      "scientific_name": "Aphanocapsa holistica",
       "taxa": [
         "cyano"
       ],
@@ -2428,11 +2957,33 @@
         {
           "src": "images/Aphanocapsa_holistica_Honeoye_070517_3.jpg",
           "alt": "No Image",
-          "gallery_caption": "Aphanocapsa holistica"
+          "gallery_caption": "Aphanocapsa sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Cyanobacteriota",
+          "class": "Cyanophyceae",
+          "order": "Chroococcales",
+          "family": "Microcystaceae",
+          "genus": "Aphanocapsa"
+        },
+        "description": "Aphanocapsa is a colonial cyanobacteria, with cells arranged in irregular or circular colonies. Cell sizes are typically small, ranging from 1.0-3.0 um.",
+        "references": ["Nägeli 1849"],
+        "functional_groups": ["K (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "aphanocapsa-holistica-detail-1",
+            "src": "images/Aphanocapsa_holistica_Honeoye_070517_3.jpg",
+            "alt": "Aphanocapsa holistica",
+            "caption": "Morales"
+          }
+        ]
+      }
     },
+    
+
     {
       "id": "aphanothece-sp",
       "scientific_name": "Aphanothece sp.",
@@ -2454,8 +3005,30 @@
           "gallery_caption": "Aphanothece sp."
         }
       ],
-      "details": null
+       "details": {
+        "taxonomy": {
+          "phylum": "Cyanobacteriota",
+          "class": "Cyanophyceae",
+          "order": "Chroococcales",
+          "family": "Synechococcaceae",
+          "genus": "Aphanothece"
+        },
+        "description": "Aphanothece is a colonial cyanobacteria, with cylindrical/ovoid/rod shaped cells arranged in irregular or circular colonies. Cell sizes are typically small, ranging from 1.0-3.0 um.",
+        "references": ["Nägeli 1849"],
+        "functional_groups": ["K (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "aphanothece-sp-detail-1",
+            "src":"images/aphanothece2.png",
+            "alt": "Aphanothece sp.",
+            "caption": "Morales"
+          }
+        ]
+      }
     },
+
+
     {
       "id": "gloeotrichia-sp",
       "scientific_name": "Gloeotrichia sp.",
@@ -2463,7 +3036,8 @@
         "cyano"
       ],
       "morphology": [
-        "colonial"
+        "colonial",
+        "filamentous"
       ],
       "images": [
         {
@@ -2477,29 +3051,32 @@
           "gallery_caption": "Gloeotrichia sp."
         }
       ],
-      "details": null
+       "details": {
+        "taxonomy": {
+          "phylum": "Cyanobacteria",
+          "class": "Cyanophyceae",
+          "order": "Nostocales",
+          "family": "Gloeotrichiaceae",
+          "genus": "Gloeotrichia"
+        },
+        "description": "Gloeotrichia is a diazatrophic, filamentous, colonial cyanobacteria, that forms large spherical colonies that can be seen with the naked eye. These cyanobacteria are characterized by heterocytes at their terminal ends, clustering in the center of large, spherical colonies.",
+        "references": ["J. Agardh ex Bornet et Flathault 1886"],
+        "functional_groups": ["H2 (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "gloeotrichia-sp-detail-1",
+            "src":"images/gloeotrichia.png",
+            "alt": "Gloeotrichia sp.",
+            "caption": "Morales"
+          }
+        ]
+      }
     },
+
     {
-      "id": "gloeotrichia-echinulata",
-      "scientific_name": "Gloeotrichia echinulata",
-      "taxa": [
-        "cyano"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/Gloeotrichia_echinulata_Honeoye_070517_5.jpg",
-          "alt": "No Image",
-          "gallery_caption": "Gloeotrichia echinulata"
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "gomphosphaeria-aponina",
-      "scientific_name": "Gomphosphaeria aponina",
+      "id": "gomphosphaeria-sp.",
+      "scientific_name": "Gomphosphaeria sp.",
       "taxa": [
         "cyano"
       ],
@@ -2510,11 +3087,32 @@
         {
           "src": "images/gomphosphaeria_aponina.png",
           "alt": "No Image",
-          "gallery_caption": "Gomphosphaeria aponina"
+          "gallery_caption": "Gomphosphaeria sp."
         }
       ],
-      "details": null
+       "details": {
+        "taxonomy": {
+          "phylum": "Cyanobacteria",
+          "class": "Cyanophyceae",
+          "order": "Chroococcales",
+          "family": "Gomphosphaeriaceae",
+          "genus": "Gomphosphaeria"
+        },
+        "description": "Gomphosphaeria is a colonial cyanobacteria that can form spherical or irregular colonies. Cells are elongate, attached to stalks, and form radial arrangements within the colony. ",
+        "references": ["Kützing  1836"],
+        "functional_groups": ["Lm (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "gomphosphaeria-sp-detail-1",
+            "src":"images/gomphosphaeria_aponina.png",
+            "alt": "Gomphosphaeria sp.",
+            "caption": "Morales"
+          }
+        ]
+      }
     },
+
     {
       "id": "merismopedia-sp",
       "scientific_name": "Merismopedia sp.",
@@ -2531,29 +3129,31 @@
           "gallery_caption": "Merismopedia sp."
         }
       ],
-      "details": null
+      "details": {
+        "taxonomy": {
+          "phylum": "Cyanobacteria",
+          "class": "Cyanophyceae",
+          "order": "Chroococcales",
+          "family": "Merismopediaceae",
+          "genus": "Merismopedia"
+        },
+        "description": "Merismopedia is a colonial cyanobacteria that forms flat, plate-like colonies. Cells are arranged in a grid-like pattern.",
+        "references": ["Meyen 1839"],
+        "functional_groups": ["Lo (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "merismopedia-sp-detail-1",
+            "src": "images/merismopedia.jpg",
+            "alt": "Merismopedia sp.",
+            "caption": "Photo: 2013 Algae Class, Glenn"
+          }
+        ]
+      }
     },
     {
-      "id": "microcystis-flos-aquae",
-      "scientific_name": "Microcystis flos-aquae",
-      "taxa": [
-        "cyano"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/microcystis2.png",
-          "alt": "No Image",
-          "gallery_caption": "Microcystis flos-aquae"
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "microcystis-aeruginosa",
-      "scientific_name": "Microcystis aeruginosa",
+      "id": "microcystis-sp.",
+      "scientific_name": "Microcystis sp.",
       "taxa": [
         "cyano"
       ],
@@ -2564,16 +3164,16 @@
         {
           "src": "images/microcystis.png",
           "alt": "No Image",
-          "gallery_caption": "Microcystis aeruginosa"
+          "gallery_caption": "Microcystis sp."
         },
         {
           "src": "images/Champ-NorthHero-070319.lif_M-aeruginosa1.jpg",
           "alt": "No Image",
-          "gallery_caption": "Microcystis aeruginosa"
+          "gallery_caption": "Microcystis sp."
         }
       ],
       "details": {
-        "description": "Microcystis is a colonial cyanobacterium that can form dense blooms in eutrophic waters. Microcystis is a common producer of microcystins, which are a class of heptatotoxins./p> Phylum: Cyanobacteria Class: Cyanophyceae Order: Chroococcales Family: Microcystaceae Genus: Microcystis Reference: Kützing ex Lemmermann (1907) Functional Group: M - eutrophic to hypereutrophic, small- to medium-sized waterbodies. (Padisa ́k et al. 2009) Vermont Lakes:",
+        "description": "Microcystis is a colonial cyanobacterium that can form dense blooms in eutrophic waters. Microcystis is a common producer of microcystins, which are a class of heptatotoxins./p> Phylum: Cyanobacteria Class: Cyanophyceae Order: Chroococcales Family: Microcystaceae Genus: Microcystis Reference: Kutzing ex Lemmermann (1907) Functional Group: M - eutrophic to hypereutrophic, small- to medium-sized waterbodies. (Padisa Ìk et al. 2009) Vermont Lakes:",
         "taxonomy": {
           "phylum": "Cyanobacteria",
           "class": "Cyanophyceae",
@@ -2582,10 +3182,10 @@
           "genus": "Microcystis"
         },
         "references": [
-          "Kützing ex Lemmermann (1907)"
+          "Kutzing ex Lemmermann (1907)"
         ],
         "functional_groups": [
-          "M - eutrophic to hypereutrophic, small- to medium-sized waterbodies. (Padisa ́k et al. 2009)"
+          "M - eutrophic to hypereutrophic, small- to medium-sized waterbodies. (Padisak et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -2597,368 +3197,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "snowella-sp",
-      "scientific_name": "Snowella sp.",
-      "taxa": [
-        "cyano"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/snowella.png",
-          "alt": "No Image",
-          "gallery_caption": "Snowella sp."
-        },
-        {
-          "src": "images/snowella2.png",
-          "alt": "No Image",
-          "gallery_caption": "Snowella sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "woronichinia-sp",
-      "scientific_name": "Woronichinia sp.",
-      "taxa": [
-        "cyano"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/woronichinia.png",
-          "alt": "No Image",
-          "gallery_caption": "Woronichinia sp."
-        },
-        {
-          "src": "images/woronichinia2.png",
-          "alt": "No Image",
-          "gallery_caption": "Woronichinia sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "woronichinia-naegeliana",
-      "scientific_name": "Woronichinia naegeliana",
-      "taxa": [
-        "cyano"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/Honeoye_11Oct_Woronichinia_naegeliana.jpg",
-          "alt": "No Image",
-          "gallery_caption": "Woronichinia naegeliana"
-        },
-        {
-          "src": "images/Woronichinia_naegeliana_Champlain2_030118.jpg",
-          "alt": "No Image",
-          "gallery_caption": "Woronichinia naegeliana"
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "asterionella-formosa",
-      "scientific_name": "Asterionella formosa",
-      "taxa": [
-        "diatom"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/asterionella_formosa.png",
-          "alt": "No Image",
-          "gallery_caption": "Asterionella formosa"
-        },
-        {
-          "src": "images/Asterionella_formosa_Champlain.jpg",
-          "alt": "No Image",
-          "gallery_caption": "Asterionella formosa"
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "fragilaria-sp",
-      "scientific_name": "Fragilaria sp.",
-      "taxa": [
-        "diatom"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/fragilaria.png",
-          "alt": "No Image",
-          "gallery_caption": "Fragilaria sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "tabellaria-sp",
-      "scientific_name": "Tabellaria sp.",
-      "taxa": [
-        "diatom"
-      ],
-      "morphology": [
-        "chain"
-      ],
-      "images": [
-        {
-          "src": "images/tabellaria.png",
-          "alt": "No Image",
-          "gallery_caption": "Tabellaria sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "diatoma-sp",
-      "scientific_name": "Diatoma sp.",
-      "taxa": [
-        "diatom"
-      ],
-      "morphology": [
-        "chain"
-      ],
-      "images": [
-        {
-          "src": "images/diatoma.png",
-          "alt": "No Image",
-          "gallery_caption": "Diatoma sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "dinobryon-sp",
-      "scientific_name": "Dinobryon sp.",
-      "taxa": [
-        "chrysophyte"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/dinobryon.png",
-          "alt": "No Image",
-          "gallery_caption": "Dinobryon sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "dinobryon-sociale-var-americanum",
-      "scientific_name": "Dinobryon sociale var. americanum",
-      "taxa": [
-        "chrysophyte"
-      ],
-      "morphology": [
-        "colonial"
-      ],
-      "images": [
-        {
-          "src": "images/Dinobryon_sociale_Honeoye_070517_7.jpg",
-          "alt": "No Image",
-          "gallery_caption": "Dinobryon sociale var. americanum"
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "euglena-sp",
-      "scientific_name": "Euglena sp.",
-      "taxa": [
-        "euglenoid"
-      ],
-      "morphology": [
-        "unicell"
-      ],
-      "images": [
-        {
-          "src": "images/euglena.png",
-          "alt": "No Image",
-          "gallery_caption": "Euglena sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "euglena-elastica",
-      "scientific_name": "Euglena elastica",
-      "taxa": [
-        "euglenoid"
-      ],
-      "morphology": [
-        "unicell"
-      ],
-      "images": [
-        {
-          "src": "images/Euglena_elastica_DairyFarmPond_C2.jpg",
-          "alt": "No Image",
-          "gallery_caption": "Euglena elastica"
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "komma-caudata",
-      "scientific_name": "Komma caudata",
-      "taxa": [
-        "cryptomonad"
-      ],
-      "morphology": [
-        "unicell"
-      ],
-      "images": [
-        {
-          "src": "images/komma.png",
-          "alt": "No Image",
-          "gallery_caption": "Komma caudata"
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "lepocinclis-sp",
-      "scientific_name": "Lepocinclis sp.",
-      "taxa": [
-        "euglenoid"
-      ],
-      "morphology": [
-        "unicell"
-      ],
-      "images": [
-        {
-          "src": "images/lepocinclis.png",
-          "alt": "No Image",
-          "gallery_caption": "Lepocinclis sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "mallomonas-sp",
-      "scientific_name": "Mallomonas sp.",
-      "taxa": [
-        "synurophyte"
-      ],
-      "morphology": [
-        "unicell"
-      ],
-      "images": [
-        {
-          "src": "images/mallomonas.png",
-          "alt": "No Image",
-          "gallery_caption": "Mallomonas sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "phacus-sp",
-      "scientific_name": "Phacus sp.",
-      "taxa": [
-        "euglenoid"
-      ],
-      "morphology": [
-        "unicell"
-      ],
-      "images": [
-        {
-          "src": "images/phacus.png",
-          "alt": "No Image",
-          "gallery_caption": "Phacus sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "synura-sp",
-      "scientific_name": "Synura sp.",
-      "taxa": [
-        "synurophyte"
-      ],
-      "morphology": [
-        "unicell"
-      ],
-      "images": [
-        {
-          "src": "images/synura.png",
-          "alt": "No Image",
-          "gallery_caption": "Synura sp."
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "cryptomonas-marsonii",
-      "scientific_name": "Cryptomonas marsonii",
-      "taxa": [
-        "cryptomonad"
-      ],
-      "morphology": [
-        "unicell"
-      ],
-      "images": [
-        {
-          "src": "images/Cryptomonas_marsonii_Honeoye_070517_10.png",
-          "alt": "No Image",
-          "gallery_caption": "Cryptomonas marsonii"
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "plagioselmis-nanoplanctica",
-      "scientific_name": "Plagioselmis nanoplanctica",
-      "taxa": [
-        "cryptomonad"
-      ],
-      "morphology": [
-        "unicell"
-      ],
-      "images": [
-        {
-          "src": "images/Plagioselmis_nanoplanctica_Honeoye_070517_8.png",
-          "alt": "No Image",
-          "gallery_caption": "Plagioselmis nanoplanctica"
-        }
-      ],
-      "details": null
-    },
-    {
-      "id": "romeria-simplex",
-      "scientific_name": "Romeria simplex",
-      "taxa": [
-        "cyano"
-      ],
-      "morphology": [
-        "filamentous"
-      ],
-      "images": [
-        {
-          "src": "images/Romeria_simplex2_DairyFarmPond_C2.jpg",
-          "alt": "No Image",
-          "gallery_caption": "Romeria simplex"
-        }
-      ],
-      "details": null
     },
     {
       "id": "staurastrum-sp",
@@ -2989,7 +3227,7 @@
           "Ralfs (1848)"
         ],
         "functional_groups": [
-          "N - \"continuous or semi-continuous mixed layer of 2–3 m in thickness. This association can be represented in shallow lakes where the mean depth is of this order or greater, as well as in the epilimnia of stratified lakes when the mixing criterion is satisfied.\"(Padisa ́k et al. 2009)"
+          "N - \"continuous or semi-continuous mixed layer of 2â€“3 m in thickness. This association can be represented in shallow lakes where the mean depth is of this order or greater, as well as in the epilimnia of stratified lakes when the mixing criterion is satisfied.\"(Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3031,7 +3269,7 @@
           "Ehrenberg (1832)"
         ],
         "functional_groups": [
-          "W2 - \"meso-eutrophic ponds, even temporary shallow lakes\" (Padisa ́k et al. 2009)"
+          "W2 - \"meso-eutrophic ponds, even temporary shallow lakes\" (Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3073,7 +3311,7 @@
           "(Chodat) An, Friedel et E.Hegewald (1999)"
         ],
         "functional_groups": [
-          "J - \"shallow, mixed, highly enriched systems\" (Padisa ́k et al. 2009)"
+          "J - \"shallow, mixed, highly enriched systems\" (Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3115,7 +3353,7 @@
           "Ehrenberg (1832)"
         ],
         "functional_groups": [
-          "G - \"nutrient-rich conditions in stagnating water columns; small eutrophic lakes and very stable phases in larger river-fed basins and storage reservoirs.\"(Padisa ́k et al. 2009)"
+          "G - \"nutrient-rich conditions in stagnating water columns; small eutrophic lakes and very stable phases in larger river-fed basins and storage reservoirs.\"(Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3157,7 +3395,7 @@
           "Bory (1826)"
         ],
         "functional_groups": [
-          "G - \"nutrient-rich conditions in stagnating water columns; small eutrophic lakes and very stable phases in larger river-fed basins and storage reservoirs.\"(Padisa ́k et al. 2009)"
+          "G - \"nutrient-rich conditions in stagnating water columns; small eutrophic lakes and very stable phases in larger river-fed basins and storage reservoirs.\"(Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3199,7 +3437,7 @@
           "Lemmermann (1898)"
         ],
         "functional_groups": [
-          "X1 - \"shallow, eu-hypertrophic environments\"(Padisa ́k et al. 2009)"
+          "X1 - \"shallow, eu-hypertrophic environments\"(Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3241,7 +3479,7 @@
           "Lackey (1939)"
         ],
         "functional_groups": [
-          "X2 - \"shallow, meso-eutrophic environments\"(Padisa ́k et al. 2009)"
+          "X2 - \"shallow, meso-eutrophic environments\"(Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3283,7 +3521,7 @@
           "Corda (1838)"
         ],
         "functional_groups": [
-          "X1 - \"shallow, eu-hypertrophic environments\"(Padisa ́k et al. 2009)"
+          "X1 - \"shallow, eu-hypertrophic environments\"(Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3325,7 +3563,7 @@
           "Grunow (1867)"
         ],
         "functional_groups": [
-          "MP - \"frequently stirred up, inorganic, turbid shallow lakes\"(Padisa ́k et al. 2009)"
+          "MP - \"frequently stirred up, inorganic, turbid shallow lakes\"(Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3367,7 +3605,7 @@
           "Ehrenberg (1837)"
         ],
         "functional_groups": [
-          "MP - \"frequently stirred up, inorganic, turbid shallow lakes\"(Padisa ́k et al. 2009)"
+          "MP - \"frequently stirred up, inorganic, turbid shallow lakes\"(Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3406,10 +3644,10 @@
           "genus": "Stigeoclonium"
         },
         "references": [
-          "Kützing 1843"
+          "Kutzing 1843"
         ],
         "functional_groups": [
-          "Td - \"mesotrophic standing waters, or slow-flowing rivers with emergent macrophytes\". Typical representatives of this group include epiphytic and metaphytic desmids, filamentous green algae and sediment dwelling diatoms. (Padisa ́k et al. 2009)"
+          "Td - \"mesotrophic standing waters, or slow-flowing rivers with emergent macrophytes\". Typical representatives of this group include epiphytic and metaphytic desmids, filamentous green algae and sediment dwelling diatoms. (Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3448,10 +3686,10 @@
           "genus": "Spirogyra"
         },
         "references": [
-          "Kützing 1843"
+          "Kutzing 1843"
         ],
         "functional_groups": [
-          "MP (Padisa ́k et al. 2009)"
+          "MP (Padisa Ìk et al. 2009)"
         ],
         "vermont_lakes": "",
         "images": [
@@ -3463,6 +3701,593 @@
           }
         ]
       }
+    },
+    {
+      "id": "snowella-sp",
+      "scientific_name": "Snowella sp.",
+      "taxa": [
+        "cyano"
+      ],
+      "morphology": [
+        "colonial"
+      ],
+      "images": [
+        {
+          "src": "images/snowella.png",
+          "alt": "No Image",
+          "gallery_caption": "Snowella sp."
+        },
+        {
+          "src": "images/snowella2.png",
+          "alt": "No Image",
+          "gallery_caption": "Snowella sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Cyanobacteria",
+          "class": "Cyanophyceae",
+          "order": "Chroococcales",
+          "family": "Microcystaceae",
+          "genus": "Snowella"
+        },
+        "description": "A genus of coccoid cyanobacteria that forms colonies with smooth, colorless mucilaginous envelopes and pseudodichotomously branched mucilaginous stalks. Its cells are spherical or radially elongated, spaced apart",
+        "references": ["Elenkin, 1938"],
+        "functional_groups": ["Lo: \" deep and shallow, oligo to eutrophic, medium to large lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "snowella-sp-detail-1",
+            "src": "images/snowella2.png",
+            "alt": "Snowella sp.",
+            "caption": "Photo: 2014 Algae Class, Morales, Manoylov"
+          }
+        ]
+      }
+    },
+    {
+      "id": "woronichinia-sp",
+      "scientific_name": "Woronichinia sp.",
+      "taxa": [
+        "cyano"
+      ],
+      "morphology": [
+        "colonial"
+      ],
+      "images": [
+        {
+          "src": "images/woronichinia.png",
+          "alt": "No Image",
+          "gallery_caption": "Woronichinia sp."
+        },
+        {
+          "src": "images/woronichinia2.png",
+          "alt": "No Image",
+          "gallery_caption": "Woronichinia sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Cyanobacteria",
+          "class": "Cyanophyceae",
+          "order": "Chroococcales",
+          "family": "Microcystaceae",
+          "genus": "Woronichinia"
+        },
+        "description": "A genus of coccoid cyanobacteria that forms spherical, ellipsoidal, or irregular/kidney-shaped colonies as cells divide. Colonies are hollow with a single outer layer of oval or radial cells attached to mucilaginous stalks radiating from the center",
+        "references": ["Elenkin, 1933"],
+        "functional_groups": ["Lo: \" deep and shallow, oligo to eutrophic, medium to large lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "woronichinia-sp-detail-1",
+            "src": "images/woronichinia2.png",
+            "alt": "Woronichinia sp.",
+            "caption": "Photo: 2013 Algae Class, Morales"
+          }
+        ]
+      }
+    },
+    {
+      "id": "asterionella-sp.",
+      "scientific_name": "Asterionella sp.",
+      "taxa": [
+        "diatom"
+      ],
+      "morphology": [
+        "colonial"
+      ],
+      "images": [
+        {
+          "src": "images/asterionella_formosa.png",
+          "alt": "No Image",
+          "gallery_caption": "Asterionella sp."
+        },
+        {
+          "src": "images/Asterionella_formosa_Champlain.jpg",
+          "alt": "No Image",
+          "gallery_caption": "Asterionella sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Fragilariophyceae",
+          "order": "Tabellariales",
+          "family": "Tabellariaceae",
+          "genus": "Asterionella"
+        },
+        "description": "A genus of pennate freshwater diatoms famous for grouping into star-shaped colonies, ",
+        "references": ["Hassall, 1850"],
+        "functional_groups": ["C: \"eutrophic small- and medium sized lakes with species sensitive to the onset of stratification.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "asterionella-formosa-detail-1",
+            "src": "images/Asterionella_formosa_Champlain.jpg",
+            "alt": "Asterionella sp.",
+            "caption": "Photo: Algae Class 2014, Morales"
+          }
+        ]
+      }
+    },
+     {
+      "id": "fragilaria-sp",
+      "scientific_name": "Fragilaria sp.",
+      "taxa": [
+        "diatom"
+      ],
+      "morphology": [
+        "colonial"
+      ],
+      "images": [
+        {
+          "src": "images/fragilaria.png",
+          "alt": "No Image",
+          "gallery_caption": "Fragilaria sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Fragilariophyceae",
+          "order": "Fragilariales",
+          "family": "Fragilariaceae",
+          "genus": "Fragilaria"
+        },
+        "description": "Fragilaria is a genus of freshwater and marine diatoms that form ribbon-like or chain-shaped colonies by linking their cells side-by-side. Individual cells are elongated and symmetrical with silica cell walls.",
+        "references": ["Lyngbye, 1819"],
+        "functional_groups": ["P: \" similar to that of codon N but at higher trophic states.\", MP: \"frequently stirred up, inorganically turbid shallow lakes.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "fragilaria-sp-detail-1",
+            "src": "images/fragilaria.png",
+            "alt": "Fragilaria sp.",
+            "caption": "Photo: Morales"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tabellaria-sp",
+      "scientific_name": "Tabellaria sp.",
+      "taxa": [
+        "diatom"
+      ],
+      "morphology": [
+        "chain"
+      ],
+      "images": [
+        {
+          "src": "images/tabellaria.png",
+          "alt": "No Image",
+          "gallery_caption": "Tabellaria sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Fragilariophyceae",
+          "order": "Tabellariales",
+          "family": "Tabellariaceae",
+          "genus": "Tabellaria"
+        },
+        "description": "A genus of araphid diatoms known for forming distinctive zigzag colonies with cells havinga distinct rectangular shape.",
+        "references": ["Ehrenberg ex Kützing, 1844"],
+        "functional_groups": ["N - \"continuous or semi-continuous mixed layer of 2-3 m in thickness. This association can be represented in shallow lakes where the mean depth is of this order or greater, as well as in the epilimnia of stratified lakes when the mixing criterion is satisfied.\"(Padisa Ìk et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "tabellaria-sp-detail-1",
+            "src": "images/tabellaria.png",
+            "alt": "Tabellaria sp.",
+            "caption": "Photo: Manoylov"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diatoma-sp",
+      "scientific_name": "Diatoma sp.",
+      "taxa": [
+        "diatom"
+      ],
+      "morphology": [
+        "chain"
+      ],
+      "images": [
+        {
+          "src": "images/diatoma.png",
+          "alt": "No Image",
+          "gallery_caption": "Diatoma sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Bacillariophyta",
+          "class": "Fragilariophyceae",
+          "order": "Tabellariales",
+          "family": "Tabellariaceae",
+          "genus": "Diatoma"
+        },
+        "description": "A genus of araphid pennate diatoms often found in plankton and attached benthic communities, where they frequently form chain-like colonies.",
+        "references": ["Bory, 1824"],
+        "functional_groups": ["D: \" shallow turbid waters including rivers.\"(Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "diatoma-sp-detail-1",
+            "src": "images/diatoma.png",
+            "alt": "Diatoma sp.",
+            "caption": "Photo: 2014 Algae Class, Morales"
+          }
+        ]
+      }
+    },
+        {
+      "id": "dinobryon-sp",
+      "scientific_name": "Dinobryon sp.",
+      "taxa": [
+        "chrysophyte"
+      ],
+      "morphology": [
+        "colonial"
+      ],
+      "images": [
+        {
+          "src": "images/dinobryon.png",
+          "alt": "No Image",
+          "gallery_caption": "Dinobryon sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Heterokontophyta",
+          "class": "Chrysophyceae",
+          "order": "Chrysophyales",
+          "family": "Dinobryonaceae",
+          "genus": "Dinobryon"
+        },
+        "description": "A genus of microscopic golden algae (class Chrysophyceae) found mostly in temperate freshwater lakes and ponds, where it forms branched, tree-like or chain-like colonies. Each cell sits inside a tiny, vase- or funnel-shaped cellulose shell called a lorica. Lorica shape is key to identifying species of Dinobryon. Cells have two flagella, one of which is used for locomotion and the other for feeding. Dinobryon is a mixotroph, meaning it can photosynthesize and also ingest bacteria and other small particles.",
+        "references": [" Ehrenberg, 1834"],
+        "functional_groups": ["E: \" usually small, shallow, base poor lakes or heterotrophic ponds.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "dinobryon-sp-detail-1",
+            "src": "images/dinobryon.png",
+            "alt": "Dinobryon sp.",
+            "caption": "Photo: Morales"
+          }
+        ]
+      }
+    },
+        {
+      "id": "euglena-sp",
+      "scientific_name": "Euglena sp.",
+      "taxa": [
+        "euglenoid"
+      ],
+      "morphology": [
+        "unicell"
+      ],
+      "images": [
+        {
+          "src": "images/euglena.png",
+          "alt": "No Image",
+          "gallery_caption": "Euglena sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Euglenophyta",
+          "class": "Euglenophyceae",
+          "order": "Euglenales",
+          "family": "Euglenaceae",
+          "genus": "Euglena"
+        },
+        "description": "Euglena are a genus of solitary, flagellates lacking a rigid cell wall. They are charcterized as mixotrophs. Each cell features two flagella emerging from an anterior reservoir one typically long and emergent for locomotion, a light-sensitive red eyespot (stigma), green chloroplasts for photosynthesis.",
+        "references": ["Ehrenberg, 1830"],
+        "functional_groups": ["W1: \"ponds, even temporary, rich inorganic matter from husbandry or sewages.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "euglena-sp-detail-1",
+            "src": "images/euglena.png",
+            "alt": "Euglena sp.",
+            "caption": "Photo: 2013 Algae Class, Fescher"
+          }
+        ]
+      }
+    },
+      {
+      "id": "komma-sp.",
+      "scientific_name": "Komma sp.",
+      "taxa": [
+        "cryptomonad"
+      ],
+      "morphology": [
+        "unicell"
+      ],
+      "images": [
+        {
+          "src": "images/komma.png",
+          "alt": "No Image",
+          "gallery_caption": "Komma sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Cryptista",
+          "class": "Cryptophyceae",
+          "order": "Pyrenomonadales",
+          "family": "Hemiselmidaceae",
+          "genus": "Komma"
+        },
+        "description": "Cells are roughly 4.5 to 5.5 μm wide by 7 to 10 μm long with a pointed, comma-like shape, two unequal flagella, and a covering made of hexagonal plates.",
+        "references": ["D.R.A.Hill, 1991"],
+        "functional_groups": ["Y:\"this codon, mostly including large cryptomonads but also small dinoflagellates, refers to a wide range of habitats, which reflect the ability of its representative species to live in almost all lentic ecosystems when grazing pressure is low.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "komma-sp-detail-1",
+            "src": "images/komma.png",
+            "alt": "Komma sp.",
+            "caption": "Photo: Morales"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lepocinclis-sp",
+      "scientific_name": "Lepocinclis sp.",
+      "taxa": [
+        "euglenoid"
+      ],
+      "morphology": [
+        "unicell"
+      ],
+      "images": [
+        {
+          "src": "images/lepocinclis.png",
+          "alt": "No Image",
+          "gallery_caption": "Lepocinclis sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Euglenophyta",
+          "class": "Euglenophyceae",
+          "order": "Euglenida",
+          "family": "Phacaceae",
+          "genus": "Lepocinclis"
+        },
+        "description": "Green, phototrophic flagellates with ovoid, rigid, unflattened cells, often with a tapering, posterior spine and pronounced pellicular striations. ",
+        "references": ["Perty, 1849"],
+        "functional_groups": ["W1: \"ponds, even temporary, rich inorganic matter from husbandry or sewages.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "lepocinclis-sp-detail-1",
+            "src": "images/lepocinclis.png",
+            "alt": "Lepocinclis sp.",
+            "caption": "2013 Algae Class, Vander Meer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mallomonas-sp",
+      "scientific_name": "Mallomonas sp.",
+      "taxa": [
+        "synurophyte"
+      ],
+      "morphology": [
+        "unicell"
+      ],
+      "images": [
+        {
+          "src": "images/mallomonas.png",
+          "alt": "No Image",
+          "gallery_caption": "Mallomonas sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Heterokontophyta",
+          "class": "Chrysophyceae",
+          "order": "Synurales",
+          "family": "Mallomonadaceae",
+          "genus": "Mallomonas"
+        },
+        "description": " A diverse genus of solitary, unicellular freshwater golden-brown algae (synurophytes) characterized by an outer armor of overlapping silica scales and articulated silica bristles.",
+        "references": ["Perty, 1852"],
+        "functional_groups": ["E: \" usually small, shallow, base poor lakes or heterotrophic ponds.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "mallomonas-sp-detail-1",
+            "src": "images/mallomonas.png",
+            "alt": "Mallomonas sp.",
+            "caption": "Photo: Manoylov"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phacus-sp",
+      "scientific_name": "Phacus sp.",
+      "taxa": [
+        "euglenoid"
+      ],
+      "morphology": [
+        "unicell"
+      ],
+      "images": [
+        {
+          "src": "images/phacus.png",
+          "alt": "No Image",
+          "gallery_caption": "Phacus sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Euglenophyta",
+          "class": "Euglenophyceae",
+          "order": "Euglenida",
+          "family": "Phacaceae",
+          "genus": "Phacus"
+        },
+        "description": "A genus of free-swimming, single-celled freshwater euglenoids known for their flat, rigid, leaf-shaped bodies.",
+        "references": ["Dujardin, 1841"],
+        "functional_groups": ["W1: \"ponds, even temporary, rich inorganic matter from husbandry or sewages.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "phacus-sp-detail-1",
+            "src": "images/phacus.png",
+            "alt": "Phacus sp.",
+            "caption": "2013 Algae Class, Morales"
+          }
+        ]
+      }
+    },
+    {
+      "id": "synura-sp",
+      "scientific_name": "Synura sp.",
+      "taxa": [
+        "synurophyte"
+      ],
+      "morphology": [
+        "unicell"
+      ],
+      "images": [
+        {
+          "src": "images/synura.png",
+          "alt": "No Image",
+          "gallery_caption": "Synura sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Heterokontophyta",
+          "class": "Chrysophyceae",
+          "order": "Synurales",
+          "family": "Synuraceae",
+          "genus": "Synura"
+        },
+        "description": " A genus of microscopic, golden-brown algae that form swimming spherical or oval colonies covered in tiny silica scales. Cells join at their inner ends with two whip-like flagella pointing outward, letting the whole colony spin and swim.",
+        "references": ["Ehrenberg, 1834"],
+        "functional_groups": ["W1: \" ponds, even temporary, rich in organic matter from decomposition of vegetal matter (humic environments), but not acidic.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "synura-sp-detail-1",
+            "src": "images/synura.png",
+            "alt": "Synura sp.",
+            "caption": "Photo: 2013 Algae Class, Fetscher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Plagiomelmis-sp",
+      "scientific_name": "Plagioselmis sp.",
+      "taxa": [
+        "cryptomonad"
+      ],
+      "morphology": [
+        "unicell"
+      ],
+      "images": [
+        {
+          "src": "images/plagioselmis.png",
+          "alt": "No Image",
+          "gallery_caption": "Plagioselmis sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Cryptista",
+          "class": "Cryptophyceae",
+          "order": "Pyrenomonadales",
+          "family": "Geminigeraceae",
+          "genus": "Plagioselmis"
+        },
+        "description": " A genus of small, comma-shaped cryptophyte algae,  biflagellates with a pointed tail, a ventral furrow lined with ejectisomes, and a single pink-to-orange chloroplast containing a pyrenoid, all encased in a periplast of hexagonal inner plates.",
+        "references": ["Butcher ex G.Novarino, I.A.N.Lucas & S.Morrall, 1994"],
+        "functional_groups": ["X2 - \"shallow, meso-eutrophic environments\"(Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "plagioselmis-sp-detail-1",
+            "src": "images/plagioselmis.png",
+            "alt": "Plagioselmis sp.",
+            "caption": "Photo: Audrey Manning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Romeria-sp",
+      "scientific_name": "Romeria sp.",
+      "taxa": [
+        "cyano"
+      ],
+      "morphology": [
+        "filamentous"
+      ],
+      "images": [
+        {
+          "src": "images/Romeria_gracilis.jpg",
+          "alt": "No Image",
+          "gallery_caption": "Romeria sp."
+        }
+      ],
+      "details": {
+        "taxonomy": {
+          "phylum": "Cyanobacteria",
+          "class": "Cyanophyceae",
+          "order": "Nodosilineales",
+          "family": "Romeriaceae",
+          "genus": "Romeria"
+        },
+        "description": " A genus of unbranched, filamentous cyanobacteria, characterized by elongated, narrow,cylindrical cells that are slightly constricted at cross-walls.",
+        "references": ["M.Koczwara, 1932"],
+        "functional_groups": ["K: \" shallow, nutrient-rich water columns.\" (Padisak et al. 2009)"],
+        "vermont_lakes": "",
+        "images": [
+          {
+            "image_id": "romeria-sp-detail-1",
+            "src": "images/Romeria_gracilis.jpg",
+            "alt": "Romeria sp.",
+            "caption": "Katelynn Warner"
+          }
+        ]
+      }
     }
   ]
 }
+
+
